@@ -4,11 +4,12 @@ A compact showcase of digital-product workflows and design thinking. Each public
 
 ## Explore
 
+[Open the interactive website](https://khdodoke-hue.github.io/portfolio-project-demos/)
+
 | Project | What you can try | Preview |
 |---|---|---|
 | [GitHub Learning Assistant](docs/learning/index.html) | Search 12 sample bilingual terms, filter by task, open context cards and attempt a practice question. | [Screenshot](docs/assets/learning-preview.png) |
 | [Local File Reviewer](docs/file-reviewer/index.html) | Choose a sample to keep, validate the synthetic group, inspect a dry-run record, and simulate a changed file. | [Screenshot](docs/assets/file-reviewer-preview.png) |
-
 | [IELTS 7.5 Journey](docs/ielts/index.html) | Explore a fictional streetscape and start a sample reading activity. | [Screenshot](docs/assets/ielts-preview.png) |
 | [Photo Studio](docs/photo-studio/index.html) | Filter synthetic color cards; mark review items and check protected samples. | [Screenshot](docs/assets/photo-studio-preview.png) |
 | [TrendScout](docs/trendscout/index.html) | Sort/filter fictional opportunities and inspect the evidence status. | [Screenshot](docs/assets/trendscout-preview.png) |
